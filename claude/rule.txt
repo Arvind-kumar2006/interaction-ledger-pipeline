@@ -1,0 +1,2 @@
+please don't never commit or use git then the adding to git 
+all things you are changing shold be works for all image , must be generic , not train on the specific image 
