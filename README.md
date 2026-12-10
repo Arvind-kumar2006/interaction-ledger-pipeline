@@ -23,7 +23,7 @@ Both are judged on the same bar. Pick the one that excites you more.
   this. We know you have a life. If you run out of time, stop and tell us in `SUBMISSION.md`
   what you'd do next. A well-explained partial solution beats a rushed complete one.
 - **Language:** Python 3.11+. Use any libraries you like; list them in `requirements.txt`.
-- **AI tools** (Claude, Cursor, Copilot, ChatGPT...) are **allowed**, as they would be on the
+- **AI tools** (Copilot, Cursor, ChatGPT...) are **allowed**, as they would be on the
   job. You must fill in [`AI_USAGE.md`](AI_USAGE.md) honestly. In the follow-up interview we'll
   ask you to walk through your code and change it live. Submit only code you understand and can
   defend.
